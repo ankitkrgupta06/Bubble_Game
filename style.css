@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+}
+
+#main{
+    height:100%;
+    width:100%;
+    background-image: url("assets/bg.webp");
+    background-size: cover;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#panel{
+    overflow: hidden;
+    width:80%;
+    height:80%;
+    background-color: rgb(27, 36, 16);
+    border-radius: 50px;
+
+}
+
+#paneltop{
+    width:100%;
+    height:100px;
+    background-color: rgb(189, 189, 5);
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 30%;
+    
+}
+
+.element{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:10px
+}
+
+.box{
+    display:flex;
+    padding:20px;
+    background-color: aliceblue;
+    border-radius: 10px;
+
+}
+
+#panelbottom{
+    height: calc(100% - 100px);
+    width: 100%;
+    padding:20px;
+    display: flex;
+    justify-content: center;
+    gap:10px;
+    flex-wrap: wrap;
+}
+
+.bubble{
+    align-items: center;
+    display: flex;
+    width:50px;
+    height:50px;
+    background-image: url("assets/bubble.png");
+    background-size: cover;
+    border-radius: 50%;
+    padding:20px;
+}
+
+.bubble:hover{
+    background-image: url("assets/bubble_hover.png");
+    background-size: cover
+
+}
+
+.over{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:aliceblue
+}
